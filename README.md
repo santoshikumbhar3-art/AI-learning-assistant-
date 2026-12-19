@@ -4,7 +4,7 @@ An AI-powered learning and debugging assistant designed to support Indian studen
 
 ---
 
-## 🌍 Why This Project
+## 🌍 Why This Project?
 In India, especially in Tier-2 and Tier-3 regions, many students struggle with programming and technical learning due to:
 - Language barriers
 - Lack of personalized mentorship
